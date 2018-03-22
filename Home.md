@@ -18,7 +18,7 @@ Use the hoovflight configurator or any <insertname>flight configurator to instal
 
 * The way we orient our motor direction is as follows...Looking down from the top of the hoover motor 1 should rotate CW. Looking at the back of the hoover, motor 2 should rotate CCW, and motor 3 CW. 
 
-Besides those settings, you shouldn't have to do anything else. 
+Besides those settings, you shouldn't have to do anything else out of the ordinary that you wouldn't do for some other quad setup. Set your receiver up on the port and configurator tab, be sure to pop on the OSD and go.  
 
 ---
 
