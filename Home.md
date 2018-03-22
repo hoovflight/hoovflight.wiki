@@ -2,7 +2,7 @@ Welcome to the Hoovflight wiki!
 
 Here I will help you set up your Hoovflight.
 
-**Installation: **
+**Installation**
 Use the hoovflight configurator or any <insertname>flight configurator to install the latest hoovflight firmware found on the release page.
 
 **Configuration**
